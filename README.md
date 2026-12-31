@@ -48,11 +48,9 @@
 | **架构可视化** | 0x4c48 | PMoS | [访问](https://pmos.lohhhha.cn) | **开发者深度工具：** 提供神经网络模型的定义与可视化，将抽象代码图形化，辅助 AI 研发与教学。 |
 | **AI 图片修复** | Ryan | 图像去模糊 | [访问](https://unblurimg.ai/) | **强功能性：** 垂直于“去模糊”场景，通过 AI 算法恢复照片清晰度，在老照片修复和取证场景下具有竞争力。 |
 | **前端开发** | octopus331 | **图生代码** | [访问](https://www.octopus31.com/code/generate) | **高技术力**：根据截图一键生成前端代码，大幅缩减 UI 开发周期，具有极强的工程应用价值。 |
-
 | **AI 视觉** | SleepyZone | **fabritor** | [访问](https://fabritor.surge.sh/) | **设计出众**：创意图片编辑器，专注于小红书、海报设计，UI 现代且切中当前自媒体风口。 |
 | **数据决策** | 罗伊 | **EarlyBird** | [访问](https://earlybird.im) | **验证利器**：低代码落地页构建工具，帮助开发者在 10 分钟内验证产品创意，商业闭环完整。 |
-| **后端工具** | Lykin | **Tiny RDM** | [访问](https://redis.tinycraft.cc/zh/) | **硬核工具**：目前市面上颜值最高、体验最轻量化的 Redis 桌面客户端，开发者生态口碑极佳。 |
-| **效率中心** | MrPan | **RunFlow** | [访问](https://myrest.top/zh-cn/myflow) | **系统级增强**：跨平台效率启动器，支持高度插件化扩展，是 Alfred/Wox 的强力国产替代方案。 |
+| **后端工具** | Lykin | **Tiny RDM** | [访问](https://redis.tinycraft.cc/zh/) | **硬核工具**：目前市面上颜值最高、体验最轻量化的 Redis 桌面客户端，开发者生态口碑极佳。 || **效率中心** | MrPan | **RunFlow** | [访问](https://myrest.top/zh-cn/myflow) | **系统级增强**：跨平台效率启动器，支持高度插件化扩展，是 Alfred/Wox 的强力国产替代方案。 |
 | **垂直领域 AI** | Wesley | **White80 Football** | [访问](https://white80.football) | **垂直新颖**：极少见的 AI 橄榄球战术分析工具，目标人群极其垂直且专业。 |
 | **内容安全** | Ethan Sunray | **Content Credentials** | [访问](https://contentcredentials.io/) | **前沿标准**：基于 C2PA 协议验证内容真实性，应对 AI 造假时代的蓝海技术，极具前瞻性。 |
 | **财务分析** | 阿禅 Jason Ng | **躺平计算器** | [访问](https://retire.money/) | **传播力强**：精准抓住当代人“提前退休”的焦虑，工具逻辑清晰，具有极强的社交裂变属性。 |
